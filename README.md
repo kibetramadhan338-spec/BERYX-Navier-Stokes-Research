@@ -56,6 +56,10 @@ No raw checkpoint archive is included at this stage. Large files will be reviewe
 - A finite-time BKM-inspired integral computed from sampled numerical data is not a proof of the mathematical BKM condition for an exact solution.
 - The initial flow, domain, viscosity, time interval, dealiasing, and time-stepping method must be held fixed in a fair refinement comparison.
 
+## Research status update
+
+A dated, source-linked note records the public Navier–Stokes proof claims and the state of the prize discussion as checked on 21 December 2026: [2026-12-21 research note](research-notes/2026-12-21-navier-stokes-claims-and-prize-status.md). The note distinguishes forced from unforced claims, lists reproducibility questions, and does not treat an announcement as an accepted proof or prize award.
+
 ## How to cite or discuss this project
 
 For now, please cite the repository URL and identify the specific experiment, notebook version, grid resolution, and date of the result being discussed. A formal paper citation will be added only if a manuscript is prepared.
