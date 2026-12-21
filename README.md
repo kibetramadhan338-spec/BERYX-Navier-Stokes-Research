@@ -60,6 +60,10 @@ No raw checkpoint archive is included at this stage. Large files will be reviewe
 
 A dated, source-linked note records the public Navier–Stokes proof claims and the state of the prize discussion as checked on 21 December 2026: [2026-12-21 research note](research-notes/2026-12-21-navier-stokes-claims-and-prize-status.md). The note distinguishes forced from unforced claims, lists reproducibility questions, and does not treat an announcement as an accepted proof or prize award.
 
+## Research notes
+
+- [Claim Audit 01 — Forced versus unforced Navier–Stokes](research-notes/claim-audit-01-forced-vs-unforced.md) — equations, the four Clay alternatives, the role of smooth forcing, and reproducibility questions for the announced unforced claim.
+
 ## How to cite or discuss this project
 
 For now, please cite the repository URL and identify the specific experiment, notebook version, grid resolution, and date of the result being discussed. A formal paper citation will be added only if a manuscript is prepared.
